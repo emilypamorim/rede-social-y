@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Y - Portal</title>
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/portal.css" />
+  <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+</head>
+<body>
+
+  <header class="navbar">
+    <img src="img/logo.png" alt="Logo" class="brand-logo" />
+    <nav>
+      <a href="portal.html" class="active">
+        <i data-feather="home"></i><span>Portal</span>
+      </a>
+      <a href="perfil.html">
+        <i data-feather="user"></i><span>Perfil</span>
+      </a>
+      <a href="historico.html">
+        <i data-feather="clock"></i><span>Historico</span>
+      </a>
+      <a href="amizades.html">
+        <i data-feather="users"></i><span>Amizades</span>
+      </a>
+      <a href="login.html">
+        <i data-feather="log-out"></i><span>Sair</span>
+      </a>
+    </nav>
+  </header>
+
+  <main class="wrapper">
+    <h1 class="page-title">Portal</h1>
+
+    <div class="search-bar">
+      <input type="text" placeholder="Buscar por usuario ou postagem..." />
+      <button class="btn btn-primary">
+        <i data-feather="search"></i> Buscar
+      </button>
+    </div>
+
+    <div class="card post-card">
+      <div class="post-header">
+        <div class="avatar"><img src="img/ana.jpg" alt="Ana" /></div>
+        <div>
+          <div class="post-author">Ana</div>
+          <div class="post-date">14 mar 2024 - 21:43</div>
+        </div>
+      </div>
+      <p class="post-body">Hoje fui caminhar na beira do lago e estava tudo muito bonito. Vale muito a pena sair de casa nos finais de semana.</p>
+      <img src="img/post1.jpg" alt="Foto do post de Ana Carolina" class="post-image" onerror="this.style.display='none'" />
+      <div class="post-actions">
+        <button><i data-feather="heart"></i> 12</button>
+        <button><i data-feather="message-circle"></i> 3</button>
+        <button><i data-feather="share-2"></i> Compartilhar</button>
+      </div>
+    </div>
+
+    <div class="card post-card">
+      <div class="post-header">
+        <div class="avatar"><img src="img/anaclara.png" alt="Ana Clara" /></div>
+        <div>
+          <div class="post-author">Ana Clara</div>
+          <div class="post-date">14 mar 2024 - 19:10</div>
+        </div>
+      </div>
+      <p class="post-body">Terminei meu projeto de web hoje. Cinco paginas HTML e CSS e muito aprendizado. Obrigado a todos que me ajudaram!</p>
+      <div class="post-actions">
+        <button><i data-feather="heart"></i> 24</button>
+        <button><i data-feather="message-circle"></i> 7</button>
+        <button><i data-feather="share-2"></i> Compartilhar</button>
+      </div>
+    </div>
+
+    <div class="card post-card">
+      <div class="post-header">
+        <div class="avatar"><img src="img/bianca.png" alt="Bianca" /></div>
+        <div>
+          <div class="post-author">Bianca</div>
+          <div class="post-date">14 mar 2024 - 16:02</div>
+        </div>
+      </div>
+      <p class="post-body">Receita de pao de queijo que fiz hoje deu muito certo. Vou postar a receita em breve.</p>
+      <div class="post-actions">
+        <button><i data-feather="heart"></i> 31</button>
+        <button><i data-feather="message-circle"></i> 10</button>
+        <button><i data-feather="share-2"></i> Compartilhar</button>
+      </div>
+    </div>
+
+    <div class="card post-card">
+      <div class="post-header">
+        <div class="avatar"><img src="img/carol.jpg" alt="Carol" /></div>
+        <div>
+          <div class="post-author">Carol</div>
+          <div class="post-date">13 mar 2024 - 22:30</div>
+        </div>
+      </div>
+      <p class="post-body">Quem acompanhou o jogo hoje? Que partida incrivel, gol nos acrescimos.</p>
+      <div class="post-actions">
+        <button><i data-feather="heart"></i> 8</button>
+        <button><i data-feather="message-circle"></i> 14</button>
+        <button><i data-feather="share-2"></i> Compartilhar</button>
+      </div>
+    </div>
+
+    <div class="card post-card">
+      <div class="post-header">
+        <div class="avatar"><img src="img/ceci.jpg" alt="Ceci" /></div>
+        <div>
+          <div class="post-author">Ceci</div>
+          <div class="post-date">13 mar 2024 - 18:55</div>
+        </div>
+      </div>
+      <p class="post-body">Comecei a ler um livro novo essa semana. Ainda nas primeiras paginas mas ja estou adorando.</p>
+      <div class="post-actions">
+        <button><i data-feather="heart"></i> 17</button>
+        <button><i data-feather="message-circle"></i> 5</button>
+        <button><i data-feather="share-2"></i> Compartilhar</button>
+      </div>
+    </div>
+
+    <div class="card post-card">
+      <div class="post-header">
+        <div class="avatar"><img src="img/emily.jpg" alt="Emily" /></div>
+        <div>
+          <div class="post-author">Emily</div>
+          <div class="post-date">13 mar 2024 - 14:12</div>
+        </div>
+      </div>
+      <p class="post-body">Viagem para o litoral confirmada no proximo mes. Alguem tem dica de hospedagem barata?</p>
+      <div class="post-actions">
+        <button><i data-feather="heart"></i> 9</button>
+        <button><i data-feather="message-circle"></i> 22</button>
+        <button><i data-feather="share-2"></i> Compartilhar</button>
+      </div>
+    </div>
+
+    <div class="card post-card">
+      <div class="post-header">
+        <div class="avatar"><img src="img/fran.jpg" alt="Fran" /></div>
+        <div>
+          <div class="post-author">Fran</div>
+          <div class="post-date">12 mar 2024 - 20:05</div>
+        </div>
+      </div>
+      <p class="post-body">Novo corte de cabelo. Mudanca necessaria de vez em quando.</p>
+      <div class="post-actions">
+        <button><i data-feather="heart"></i> 42</button>
+        <button><i data-feather="message-circle"></i> 6</button>
+        <button><i data-feather="share-2"></i> Compartilhar</button>
+      </div>
+    </div>
+
+    <div class="card post-card">
+      <div class="post-header">
+        <div class="avatar"><img src="img/fuca.jpg" alt="Fuca" /></div>
+        <div>
+          <div class="post-author">Fuca</div>
+          <div class="post-date">12 mar 2024 - 11:30</div>
+        </div>
+      </div>
+      <p class="post-body">Maratona de serie no fim de semana. Assisti tres temporadas de uma vez so. Sem arrependimentos.</p>
+      <div class="post-actions">
+        <button><i data-feather="heart"></i> 15</button>
+        <button><i data-feather="message-circle"></i> 9</button>
+        <button><i data-feather="share-2"></i> Compartilhar</button>
+      </div>
+    </div>
+
+    <div class="card post-card">
+      <div class="post-header">
+        <div class="avatar"><img src="img/iconsuppy.jpg" alt="Icon Suppy" /></div>
+        <div>
+          <div class="post-author">Icon Suppy</div>
+          <div class="post-date">11 mar 2024 - 09:18</div>
+        </div>
+      </div>
+      <p class="post-body">Meu jardim esta florindo. Cuidar de plantas e uma terapia.</p>
+      <div class="post-actions">
+        <button><i data-feather="heart"></i> 38</button>
+        <button><i data-feather="message-circle"></i> 4</button>
+        <button><i data-feather="share-2"></i> Compartilhar</button>
+      </div>
+    </div>
+
+    <div class="card post-card">
+      <div class="post-header">
+        <div class="avatar"><img src="img/paulo.jpg" alt="Paulo" /></div>
+        <div>
+          <div class="post-author">Paulo</div>
+          <div class="post-date">11 mar 2024 - 07:45</div>
+        </div>
+      </div>
+      <p class="post-body">Primeiro dia na academia apos dois meses. O corpo doeu mas a cabeca agradeceu.</p>
+      <div class="post-actions">
+        <button><i data-feather="heart"></i> 20</button>
+        <button><i data-feather="message-circle"></i> 8</button>
+        <button><i data-feather="share-2"></i> Compartilhar</button>
+      </div>
+    </div>
+
+  </main>
+
+  <script>feather.replace();</script>
+</body>
+</html>

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Y - Meu Perfil</title>
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/perfil.css" />
+  <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+</head>
+<body>
+
+  <header class="navbar">
+    <img src="img/logo.png" alt="Logo" class="brand-logo" />
+    <nav>
+      <a href="portal.html">
+        <i data-feather="home"></i><span>Portal</span>
+      </a>
+      <a href="perfil.html" class="active">
+        <i data-feather="user"></i><span>Perfil</span>
+      </a>
+      <a href="historico.html">
+        <i data-feather="clock"></i><span>Historico</span>
+      </a>
+      <a href="amizades.html">
+        <i data-feather="users"></i><span>Amizades</span>
+      </a>
+      <a href="login.html">
+        <i data-feather="log-out"></i><span>Sair</span>
+      </a>
+    </nav>
+  </header>
+
+  <main class="wrapper">
+    <h1 class="page-title">Minha Área</h1>
+
+    <div class="card">
+      <div class="profile-header">
+        <div class="profile-avatar"><img src="img/emily.jpg" alt="Emily Amorim" /></div>
+        <div class="profile-info">
+          <h2>Emily Amorim</h2>
+          <p>@emilyamorim &middot; Membro desde jan 2023</p>
+        </div>
+      </div>
+
+      <div class="profile-section-title">Informações</div>
+      <div class="profile-details">
+        <div class="profile-detail-row">
+          <i data-feather="map-pin"></i>
+          <span>São João da Boa Vista, SP</span>
+        </div>
+        <div class="profile-detail-row">
+          <i data-feather="mail"></i>
+          <span>emily@email.com</span>
+        </div>
+        <div class="profile-detail-row">
+          <i data-feather="calendar"></i>
+          <span>Nascimento: 04 de novembro de 2005</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-icon"><i data-feather="users"></i></div>
+        <div class="stat-value">47</div>
+        <div class="stat-label">Amizades</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon"><i data-feather="eye"></i></div>
+        <div class="stat-value">1.240</div>
+        <div class="stat-label">Visualizações de postagens</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon"><i data-feather="file-text"></i></div>
+        <div class="stat-value">28</div>
+        <div class="stat-label">Postagens feitas</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon"><i data-feather="heart"></i></div>
+        <div class="stat-value">315</div>
+        <div class="stat-label">Curtidas recebidas</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="profile-section-title">Ações rápidas</div>
+      <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:4px;">
+        <a href="historico.html" class="btn btn-outline">
+          <i data-feather="plus-circle"></i> Nova postagem
+        </a>
+        <a href="amizades.html" class="btn btn-outline">
+          <i data-feather="user-plus"></i> Buscar amigos
+        </a>
+        <button class="btn btn-outline">
+          <i data-feather="edit-2"></i> Editar perfil
+        </button>
+      </div>
+    </div>
+
+  </main>
+
+  <script>feather.replace();</script>
+</body>
+</html>

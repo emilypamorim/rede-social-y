@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Y - Historico</title>
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/historico.css" />
+  <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+</head>
+<body>
+
+  <header class="navbar">
+    <img src="img/logo.png" alt="Logo" class="brand-logo" />
+    <nav>
+      <a href="portal.html">
+        <i data-feather="home"></i><span>Portal</span>
+      </a>
+      <a href="perfil.html">
+        <i data-feather="user"></i><span>Perfil</span>
+      </a>
+      <a href="historico.html" class="active">
+        <i data-feather="clock"></i><span>Historico</span>
+      </a>
+      <a href="amizades.html">
+        <i data-feather="users"></i><span>Amizades</span>
+      </a>
+      <a href="login.html">
+        <i data-feather="log-out"></i><span>Sair</span>
+      </a>
+    </nav>
+  </header>
+
+  <main class="wrapper">
+    <h1 class="page-title">Historico de Postagens</h1>
+
+    <div class="new-post-form">
+      <h3>Nova postagem</h3>
+      <form action="#" method="post">
+        <div class="form-group">
+          <label for="nova-postagem">O que voce esta pensando?</label>
+          <textarea id="nova-postagem" name="postagem" placeholder="Escreva sua postagem aqui..."></textarea>
+        </div>
+        <div class="new-post-actions">
+          <button type="submit" class="btn btn-primary">
+            <i data-feather="send"></i> Publicar
+          </button>
+          <button type="reset" class="btn btn-outline">
+            <i data-feather="x"></i> Limpar
+          </button>
+        </div>
+      </form>
+    </div>
+
+    <ol class="historico-list">
+
+      <li class="historico-item">
+        <span class="historico-number">1</span>
+        <div class="historico-content">
+          <div class="historico-date">14 mar 2024 - 20:15</div>
+          <p class="historico-text">Finalmente terminei a atividade pratica da faculdade. Cinco paginas HTML prontas e responsivas!</p>
+          <div class="historico-btns">
+            <button class="btn btn-outline btn-sm"><i data-feather="edit-2"></i> Editar</button>
+            <button class="btn btn-danger btn-sm"><i data-feather="trash-2"></i> Apagar</button>
+          </div>
+        </div>
+      </li>
+
+      <li class="historico-item">
+        <span class="historico-number">2</span>
+        <div class="historico-content">
+          <div class="historico-date">13 mar 2024 - 17:42</div>
+          <p class="historico-text">Almoco de familia hoje. Muito bom rever todos. A mesa cheia de comida boa e muita conversa.</p>
+          <div class="historico-btns">
+            <button class="btn btn-outline btn-sm"><i data-feather="edit-2"></i> Editar</button>
+            <button class="btn btn-danger btn-sm"><i data-feather="trash-2"></i> Apagar</button>
+          </div>
+        </div>
+      </li>
+
+      <li class="historico-item">
+        <span class="historico-number">3</span>
+        <div class="historico-content">
+          <div class="historico-date">12 mar 2024 - 09:05</div>
+          <p class="historico-text">Comecei a aprender CSS Grid hoje. Muito mais poderoso do que eu imaginava.</p>
+          <div class="historico-btns">
+            <button class="btn btn-outline btn-sm"><i data-feather="edit-2"></i> Editar</button>
+            <button class="btn btn-danger btn-sm"><i data-feather="trash-2"></i> Apagar</button>
+          </div>
+        </div>
+      </li>
+
+      <li class="historico-item">
+        <span class="historico-number">4</span>
+        <div class="historico-content">
+          <div class="historico-date">11 mar 2024 - 21:30</div>
+          <p class="historico-text">Passeio no parque com o cachorro. Ele ficou muito animado com as outras pessoas.</p>
+          <div class="historico-btns">
+            <button class="btn btn-outline btn-sm"><i data-feather="edit-2"></i> Editar</button>
+            <button class="btn btn-danger btn-sm"><i data-feather="trash-2"></i> Apagar</button>
+          </div>
+        </div>
+      </li>
+
+      <li class="historico-item">
+        <span class="historico-number">5</span>
+        <div class="historico-content">
+          <div class="historico-date">10 mar 2024 - 14:20</div>
+          <p class="historico-text">Semana de provas chegando. Hora de rever o conteudo de programacao web.</p>
+          <div class="historico-btns">
+            <button class="btn btn-outline btn-sm"><i data-feather="edit-2"></i> Editar</button>
+            <button class="btn btn-danger btn-sm"><i data-feather="trash-2"></i> Apagar</button>
+          </div>
+        </div>
+      </li>
+
+      <li class="historico-item">
+        <span class="historico-number">6</span>
+        <div class="historico-content">
+          <div class="historico-date">9 mar 2024 - 18:50</div>
+          <p class="historico-text">Assistindo tutorial de JavaScript. Funcoes anonimas ainda me confundem um pouco.</p>
+          <div class="historico-btns">
+            <button class="btn btn-outline btn-sm"><i data-feather="edit-2"></i> Editar</button>
+            <button class="btn btn-danger btn-sm"><i data-feather="trash-2"></i> Apagar</button>
+          </div>
+        </div>
+      </li>
+
+      <li class="historico-item">
+        <span class="historico-number">7</span>
+        <div class="historico-content">
+          <div class="historico-date">8 mar 2024 - 11:10</div>
+          <p class="historico-text">Dia Internacional da Mulher. Parabens a todas as mulheres incriveis da minha vida.</p>
+          <div class="historico-btns">
+            <button class="btn btn-outline btn-sm"><i data-feather="edit-2"></i> Editar</button>
+            <button class="btn btn-danger btn-sm"><i data-feather="trash-2"></i> Apagar</button>
+          </div>
+        </div>
+      </li>
+
+      <li class="historico-item">
+        <span class="historico-number">8</span>
+        <div class="historico-content">
+          <div class="historico-date">7 mar 2024 - 08:30</div>
+          <p class="historico-text">Cafe da manha caprichado antes de uma longa quinta de aula.</p>
+          <div class="historico-btns">
+            <button class="btn btn-outline btn-sm"><i data-feather="edit-2"></i> Editar</button>
+            <button class="btn btn-danger btn-sm"><i data-feather="trash-2"></i> Apagar</button>
+          </div>
+        </div>
+      </li>
+
+      <li class="historico-item">
+        <span class="historico-number">9</span>
+        <div class="historico-content">
+          <div class="historico-date">5 mar 2024 - 23:00</div>
+          <p class="historico-text">Acabei de entregar o trabalho de banco de dados. Finalmente!</p>
+          <div class="historico-btns">
+            <button class="btn btn-outline btn-sm"><i data-feather="edit-2"></i> Editar</button>
+            <button class="btn btn-danger btn-sm"><i data-feather="trash-2"></i> Apagar</button>
+          </div>
+        </div>
+      </li>
+
+      <li class="historico-item">
+        <span class="historico-number">10</span>
+        <div class="historico-content">
+          <div class="historico-date">3 mar 2024 - 16:40</div>
+          <p class="historico-text">Primeiro post nessa rede social. Vamos ver como vai ser por aqui.</p>
+          <div class="historico-btns">
+            <button class="btn btn-outline btn-sm"><i data-feather="edit-2"></i> Editar</button>
+            <button class="btn btn-danger btn-sm"><i data-feather="trash-2"></i> Apagar</button>
+          </div>
+        </div>
+      </li>
+
+    </ol>
+  </main>
+
+  <script>feather.replace();</script>
+</body>
+</html>
